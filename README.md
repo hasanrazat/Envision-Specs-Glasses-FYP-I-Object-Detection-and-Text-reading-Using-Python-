@@ -1,0 +1,2 @@
+# Envision-Specs-Glasses-FYP-I-Object-Detection-and-Text-reading-Using-Python-
+"Envision Specs is a lightweight, wearable device that helps blind individuals recognize nearby objects and read text in real time. Using an integrated camera and earpiece, it captures live images, identifies objects, and delivers audio feedback. Built-in OCR converts printed text to speech, letting users read books, signs, and documents."
