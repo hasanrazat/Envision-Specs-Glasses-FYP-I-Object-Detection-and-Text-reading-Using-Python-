@@ -1,0 +1,7 @@
+opencv-python
+numpy
+pytesseract
+pydub
+requests
+SpeechRecognition
+pywin32
